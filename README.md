@@ -147,31 +147,9 @@ Users can:
 
 Comments are stored in the mock API data during the current app session.
 
-### Mock Data Handling
-
-The application does not use a real backend or database.
-
-Ticket and comment data are stored in module-level arrays inside:
-
-```txt
-src/lib/mock-api.ts
-```
-
-The mock API simulates real API behavior, including:
-
-- Fetching ticket list
-- Searching tickets
-- Fetching ticket detail
-- Creating tickets
-- Updating ticket status
-- Deleting tickets
-- Adding comments
-- Simulated network delay
-- Error handling
-
 ### Loading Experience
 
-To improve user experience, the app displays loading UI while data is being fetched.
+The app includes loading UI to improve user experience while data is being fetched.
 
 Included loading states:
 
@@ -208,7 +186,8 @@ src/
 │   │       └── page.tsx
 │   │
 │   ├── globals.css
-│   └── layout.tsx
+│   ├── layout.tsx
+│   └── not-found.tsx
 │
 ├── components/
 │   ├── ui/
@@ -412,7 +391,17 @@ A successful build confirms:
 - Pages can be optimized for production
 - Middleware is included in the production build
 
-## 12. Known Limitations
+## 12. Final Verification
+
+The project has been tested with:
+
+```bash
+npm run build
+```
+
+The production build completed successfully without TypeScript or compile errors.
+
+## 13. Known Limitations
 
 - Authentication is mocked and does not verify real user credentials.
 - Data is stored in memory, not in a real database.
@@ -422,7 +411,7 @@ A successful build confirms:
 - The app does not include user roles or permission levels.
 - The app does not include full ticket editing beyond status updates.
 
-## 13. Future Improvements
+## 14. Future Improvements
 
 Possible improvements:
 
@@ -435,11 +424,13 @@ Possible improvements:
 - Add full ticket editing
 - Add advanced filters
 
-## 14. GitHub Repository
+## 15. GitHub Repository
 
 Repository URL:
 
+```txt
 https://github.com/LDien/internal-ticket-management-system
+```
 
 ## Author
 
